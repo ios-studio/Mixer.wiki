@@ -2,7 +2,7 @@ In order to avoid shotgun surgery in the event you may want to change usage of m
 
 ```Swift
 class ColorAdapter {
-   private let mixer = Mixer(bundle: NSBundle(forClass: ColorService.self))
+   private let mixer = Mixer(bundle: NSBundle(forClass: ColorAdapter.self))
    
    func colorFor(color: String) -> UIColor? {
        return mixer.colorFor(color)
